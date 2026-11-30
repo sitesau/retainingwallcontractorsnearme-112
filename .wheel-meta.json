@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1037,
+  "structure": "umbrella",
+  "slug": "retainingwallcontractorsnearme-112",
+  "project": "retaining-wall-installation-glossary-809fed1d54f63ec870b0b2868f",
+  "parent_t1_ref": "retainingwallcontractorsnearme-155",
+  "node_role": "feeder",
+  "money_target": "retainingwallcontractorsnearme.com",
+  "primary_kw": "retaining wall installation glossary",
+  "intended_url": "http://retaining-wall-installation-glossary-809fed1d54f63ec870b0b2868f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "9fe58e78b1ecd343",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/retaining-wall-installation-5de524c54250cfd5e0dfd0148831cd1ab72/",
+      "anchor": "Retaining Wall Installation: A Guide to Project Scoping",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
